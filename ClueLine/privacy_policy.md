@@ -3,16 +3,25 @@
 **App:** Clueline: Crack the Secret Rule (`org.rayanak.clueline`)
 **Publisher:** Rayanak
 **Contact:** rayanak@gmail.com
-**Last updated:** 16 November 2026
+**Last updated:** 25 December 2026
 
 ## English
 
-We (Rayanak) do not run any servers for Clueline and do not collect, store,
-share or sell your personal data ourselves. The free version shows ads from
-Google, which collects some data as described below.
+We (Rayanak) do not sell your personal data. Clueline works without any account.
+Playing online sends a small amount of data through Google Firebase, and the free
+version shows ads from Google, as described below.
 
-- **No accounts.** You never sign in or give your name to us. Names typed for
-  pass-and-play stay in that game on your device and are not saved.
+- **No accounts.** You never register. Names typed for pass-and-play stay in
+  that game on your device and are not saved.
+- **Online rooms (optional).** If you choose "Play online", the app creates a
+  random user ID and stores the name you type, your moves, and whether you are
+  connected in Google Firebase, so that the people in your room can play with
+  you. Anyone who has the room code can see the names in that room. You can use
+  any nickname. Google also processes your IP address to provide the service.
+  The room is deleted when the host closes it. If the host's app stops without
+  closing it, it is deleted when they next open or join another. To have a room or a
+  user ID deleted, write to us. If you never play online, none of this is sent.
+  Google's terms: https://firebase.google.com/support/privacy
 - **No analytics.** We do not use analytics or crash-reporting services.
 - **Advertising.** The free version shows banner ads on the menu screens and
   occasional full-screen ads between rounds, provided by Google AdMob. To show,
@@ -42,13 +51,22 @@ Questions? Write to rayanak@gmail.com.
 
 ## Español
 
-Nosotros (Rayanak) no tenemos servidores para Clueline y no recopilamos,
-guardamos, compartimos ni vendemos tus datos personales. La versión gratuita
-muestra anuncios de Google, que recopila algunos datos como se explica abajo.
+Nosotros (Rayanak) no vendemos tus datos personales. Clueline funciona sin
+ninguna cuenta. Jugar en línea envía unos pocos datos a través de Google
+Firebase, y la versión gratuita muestra anuncios de Google, como se explica abajo.
 
-- **Sin cuentas.** Nunca inicias sesión ni nos das tu nombre. Los nombres
-  escritos en el modo Pasar y jugar permanecen en esa partida, en tu
-  dispositivo, y no se guardan.
+- **Sin cuentas.** Nunca te registras. Los nombres escritos en el modo Pasar y
+  jugar permanecen en esa partida, en tu dispositivo, y no se guardan.
+- **Salas en línea (opcional).** Si eliges «Jugar en línea», la aplicación crea
+  un identificador aleatorio y guarda en Google Firebase el nombre que escribes,
+  tus jugadas y si estás conectado, para que puedas jugar con las personas de tu
+  sala. Cualquiera que tenga el código puede ver los nombres de esa sala. Puedes
+  usar cualquier apodo. Google también trata tu dirección IP para prestar el
+  servicio. La sala se elimina cuando el anfitrión la cierra. Si su aplicación se
+  detiene sin cerrarla, se elimina la próxima vez que cree otra o entre en otra. Para pedir
+  que se elimine una sala o un identificador, escríbenos. Si nunca juegas en
+  línea, no se envía nada de esto.
+  Condiciones de Google: https://firebase.google.com/support/privacy
 - **Sin análisis.** No usamos servicios de análisis ni de informes de errores.
 - **Publicidad.** La versión gratuita muestra anuncios de banner en los menús y,
   de vez en cuando, anuncios a pantalla completa entre rondas, de Google AdMob.
