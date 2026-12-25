@@ -45,6 +45,23 @@ version shows ads from Google, as described below.
 - **Children.** Clueline is not directed at children under 13, and we do not
   knowingly collect their data.
 
+### How to delete your online data
+
+Clueline (by Rayanak) only stores data online if you use "Play online".
+
+1. To delete a room yourself, leave it as the host. The room is deleted at once,
+   with its names, moves and connection status.
+2. To ask us to delete data, email rayanak@gmail.com with the subject "Clueline:
+   delete my data". Include the room code and the nickname you used.
+
+**What we delete:** the room's names, moves and connection status, and the random
+user ID if we can find it from the room. Once a room is gone, that ID is no
+longer linked to a name, so we may not be able to tell which one was yours.
+
+**What we don't hold:** data Google collects for ads. Manage it in Settings >
+Privacy and ad choices, or reset the advertising ID in your Android settings.
+Data on your device is deleted when you uninstall the app.
+
 If we change this policy, we will update this page and the date above.
 
 Questions? Write to rayanak@gmail.com.
@@ -90,6 +107,26 @@ Firebase, y la versión gratuita muestra anuncios de Google, como se explica aba
   desactivada para esta aplicación.
 - **Menores.** Clueline no está dirigida a menores de 13 años y no recopilamos
   sus datos de forma consciente.
+
+### Cómo eliminar tus datos en línea
+
+Clueline (de Rayanak) solo guarda datos en línea si usas «Jugar en línea».
+
+1. Para eliminar una sala, sal de ella como anfitrión. La sala se elimina al
+   momento, con sus nombres, jugadas y estado de conexión.
+2. Para pedirnos que eliminemos datos, escribe a rayanak@gmail.com con el asunto
+   «Clueline: eliminar mis datos». Incluye el código de la sala y el apodo que
+   usaste.
+
+**Qué eliminamos:** los nombres, las jugadas y el estado de conexión de la sala,
+y el identificador aleatorio si podemos encontrarlo a partir de la sala. Cuando
+una sala ya no existe, ese identificador no está vinculado a ningún nombre, así
+que quizá no podamos saber cuál era el tuyo.
+
+**Qué no guardamos nosotros:** los datos que Google recopila para los anuncios.
+Gestiónalos en Ajustes > Privacidad y anuncios, o restablece el ID de publicidad
+en los ajustes de Android. Los datos de tu dispositivo se eliminan al desinstalar
+la aplicación.
 
 Si cambiamos esta política, actualizaremos esta página y la fecha de arriba.
 
